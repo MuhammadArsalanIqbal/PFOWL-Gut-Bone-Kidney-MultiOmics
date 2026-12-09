@@ -1,0 +1,21 @@
+# Local R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Generated analysis outputs and trained models
+/results/
+*.hdf5
+*.h5
+
+# Input data: publish only approved files or a persistent data accession
+/data/*
+!/data/README.md
+/annotations/*
+!/annotations/README.md
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
